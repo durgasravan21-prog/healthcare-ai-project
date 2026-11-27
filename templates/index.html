@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthcare AI Intelligence System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <h1>Healthcare AI</h1>
+        <p>Record Analysis System</p>
+      </div>
+      <nav id="sidebar-nav" class="nav">
+        <button class="nav-btn active" data-sec="overview">1. Overview</button>
+        <button class="nav-btn" data-sec="analysis">2. Dataset Analysis</button>
+        <button class="nav-btn" data-sec="search">3. Patient Search</button>
+        <button class="nav-btn" data-sec="knowledge">4. Knowledge Rules</button>
+        <button class="nav-btn" data-sec="ml">5. Machine Learning</button>
+        <button class="nav-btn" data-sec="clustering">6. Patient Clustering</button>
+        <button class="nav-btn" data-sec="nlp">7. Symptom NLP</button>
+        <button class="nav-btn" data-sec="naive-bayes">8. Naive Bayes</button>
+        <button class="nav-btn" data-sec="retrieval">9. Similar Retrieval</button>
+        <button class="nav-btn" data-sec="agents">10. Intelligent Agents</button>
+        <button class="nav-btn" data-sec="responsible-ai">11. Responsible AI</button>
+        <button class="nav-btn" data-sec="visualizations">12. Visualizations</button>
+      </nav>
+      <div class="sidebar-note">500 synthetic records.<br>Educational demo only.</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Overview</h2>
+          <p id="page-desc" class="muted">Summary metrics and records from data/healthcare_records.csv.</p>
+        </div>
+        <span class="pill">Synthetic Data Only</span>
+      </header>
+
+      <div id="status-banner" class="alert hidden"></div>
+      <datalist id="patient-ids"></datalist>
+
+      <!-- 1. Overview -->
+      <section id="sec-overview" class="section active">
+        <div id="overview-cards" class="grid-cards"></div>
+        <div class="grid-2">
+          <div class="card"><h3>Categories</h3><div id="ov-cat-bars" class="bars"></div></div>
+          <div class="card"><h3>Age Groups &amp; Visit Types</h3><div id="ov-age-bars" class="bars"></div><hr><div id="ov-visit-bars" class="bars"></div></div>
+        </div>
+        <div class="card">
+          <div class="row-between">
+            <h3>Patient Records</h3>
+            <form id="filter-form" class="row">
+              <input id="filter-q" class="input" placeholder="Search ID, category, symptom...">
+              <button class="btn" type="submit">Filter</button>
+            </form>
+          </div>
+          <div class="table-wrap"><table id="ov-table"></table></div>
+        </div>
+      </section>
+
+      <!-- 2. Dataset Analysis -->
+      <section id="sec-analysis" class="section">
+        <div id="analysis-cards" class="grid-cards"></div>
+        <div class="grid-2">
+          <div class="card"><h3>Avg Severity by Category</h3><div id="an-sev-bars" class="bars"></div></div>
+          <div class="card"><h3>Treatment Labels</h3><div id="an-treat-bars" class="bars"></div></div>
+        </div>
+        <div class="card"><h3>Category Pattern Summary</h3><div class="table-wrap"><table id="an-cat-table"></table></div></div>
+        <div class="grid-2">
+          <div class="card"><h3>Visit Type by Age Group</h3><div class="table-wrap"><table id="an-visit-table"></table></div></div>
+          <div class="card"><h3>Severity by Category</h3><div class="table-wrap"><table id="an-sev-table"></table></div></div>
+        </div>
+      </section>
+
+      <!-- 3. Patient Search -->
+      <section id="sec-search" class="section">
+        <div class="card">
+          <h3>Patient Similarity Graph Search</h3>
+          <form id="search-form" class="row">
+            <input id="s-start" class="input" list="patient-ids" value="SYN0001" placeholder="Start ID" required>
+            <input id="s-goal" class="input" list="patient-ids" value="SYN0020" placeholder="Goal ID" required>
+            <select id="s-alg" class="input">
+              <option value="bfs">BFS (Fewest Edges)</option>
+              <option value="dfs">DFS (Depth-First)</option>
+              <option value="ucs">UCS (Lowest Cost)</option>
+              <option value="greedy">Greedy Best-First</option>
+              <option value="astar" selected>A* Search (Optimal)</option>
+            </select>
+            <button class="btn" type="submit">Run Search</button>
+          </form>
+        </div>
+        <div id="search-out" class="hidden">
+          <div id="search-cards" class="grid-cards"></div>
+          <div class="card">
+            <p><strong>Path:</strong> <span id="search-path"></span></p>
+            <p class="muted"><strong>Visited (<span id="search-vis-count"></span>):</strong> <span id="search-vis"></span></p>
+            <p class="muted" id="search-disc"></p>
+          </div>
+          <div class="grid-2">
+            <div class="card"><h3>Path Details</h3><div class="table-wrap"><table id="search-nodes-table"></table></div><h4 style="margin-top:12px;">Edges</h4><div class="table-wrap"><table id="search-edges-table"></table></div></div>
+            <div class="card"><h3>Highlighted Graph</h3><img id="search-img" class="chart" alt="Search graph"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Knowledge-Based Reasoning -->
+      <section id="sec-knowledge" class="section">
+        <div class="card">
+          <h3>IF-THEN Educational Data-Review Rules</h3>
+          <form id="knowledge-form" class="row">
+            <input id="k-id" class="input" list="patient-ids" value="SYN0001" placeholder="Patient ID" required>
+            <button class="btn" type="submit">Evaluate Rules</button>
+          </form>
+        </div>
+        <div id="k-out" class="hidden">
+          <div id="k-cards" class="grid-cards"></div>
+          <div class="grid-2">
+            <div class="card"><h3>Record Facts</h3><div class="table-wrap"><table id="k-table"></table></div></div>
+            <div class="card"><h3>Triggered Rules</h3><div id="k-rules"></div><p class="muted" id="k-note"></p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Machine Learning -->
+      <section id="sec-ml" class="section">
+        <div class="card">
+          <h3>Decision Tree Classifier (75/25 Split)</h3>
+          <form id="ml-form" class="row">
+            <input id="ml-id" class="input" list="patient-ids" value="SYN0001" placeholder="Patient ID" required>
+            <button class="btn" type="submit">Predict Patient</button>
+          </form>
+        </div>
+        <div id="ml-cards" class="grid-cards"></div>
+        <p id="ml-limit" class="alert alert-info hidden"></p>
+        <div class="grid-2">
+          <div class="card"><h3>Feature Importance</h3><div id="ml-imp-bars" class="bars"></div></div>
+          <div class="card"><h3>Confusion Matrix</h3><img id="ml-cm-img" class="chart" alt="Confusion matrix"></div>
+        </div>
+        <div class="card"><h3>Classification Report</h3><div class="table-wrap"><table id="ml-report-table"></table></div></div>
+        <div id="ml-pred-out" class="card hidden">
+          <h3>Selected Patient Prediction</h3>
+          <div id="ml-pred-cards" class="grid-cards"></div>
+          <div class="grid-2">
+            <div><div id="ml-prob-bars" class="bars"></div><p class="muted" id="ml-pred-disc"></p></div>
+            <img id="ml-pred-img" class="chart" alt="Prediction chart">
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Patient Clustering -->
+      <section id="sec-clustering" class="section">
+        <div class="card">
+          <h3>K-Means Clustering</h3>
+          <form id="km-form" class="row">
+            <label for="km-k">Clusters (k):</label>
+            <select id="km-k" class="input" style="max-width:100px"><option>2</option><option selected>3</option><option>4</option><option>5</option></select>
+            <button class="btn" type="submit">Run K-Means</button>
+          </form>
+        </div>
+        <div id="km-cards" class="grid-cards"></div>
+        <div class="grid-2">
+          <div class="card"><h3>Cluster Summaries</h3><div class="table-wrap"><table id="km-sum-table"></table></div></div>
+          <div class="card"><h3>Cluster Visualization</h3><img id="km-img" class="chart" alt="K-Means clusters"></div>
+        </div>
+        <div class="card"><h3>Sample Record Assignments (First 30)</h3><div class="table-wrap"><table id="km-rec-table"></table></div></div>
+      </section>
+
+      <!-- 7. Symptom NLP -->
+      <section id="sec-nlp" class="section">
+        <div class="card">
+          <h3>Symptom Word Frequency &amp; Preprocessing</h3>
+          <form id="nlp-form" class="row">
+            <input id="nlp-top" type="number" class="input" value="25" min="5" max="100" style="max-width:100px">
+            <button class="btn" type="submit">Analyze Words</button>
+          </form>
+        </div>
+        <div id="nlp-cards" class="grid-cards"></div>
+        <div class="grid-2">
+          <div class="card"><h3>Top Symptom Words</h3><div id="nlp-bars" class="bars"></div></div>
+          <div class="card"><h3>Preprocessing Samples</h3><p id="nlp-stop" class="muted"></p><div class="table-wrap"><table id="nlp-table"></table></div></div>
+        </div>
+      </section>
+
+      <!-- 8. Naive Bayes -->
+      <section id="sec-naive-bayes" class="section">
+        <div class="card">
+          <h3>Multinomial Naive Bayes Classification</h3>
+          <form id="nb-form" class="row">
+            <input id="nb-q" class="input" value="cough fever" placeholder="Enter symptom words..." required>
+            <button class="btn" type="submit">Classify</button>
+          </form>
+          <div class="row" style="margin-top:8px;">
+            <button type="button" class="chip" data-nb="cough fever">cough fever</button>
+            <button type="button" class="chip" data-nb="itching skin irritation">itching skin irritation</button>
+            <button type="button" class="chip" data-nb="knee pain swelling">knee pain swelling</button>
+          </div>
+        </div>
+        <div id="nb-out" class="hidden">
+          <div id="nb-cards" class="grid-cards"></div>
+          <div class="card"><h3>Category Probabilities</h3><p id="nb-msg" class="alert alert-info hidden"></p><div id="nb-bars" class="bars"></div><p id="nb-disc" class="muted"></p></div>
+        </div>
+      </section>
+
+      <!-- 9. Similar Patient Retrieval -->
+      <section id="sec-retrieval" class="section">
+        <div class="card">
+          <h3>TF-IDF Cosine Similarity Retrieval</h3>
+          <form id="ret-form" class="row">
+            <input id="ret-q" class="input" value="sore throat cough" placeholder="Describe symptoms..." required>
+            <select id="ret-n" class="input" style="max-width:110px"><option value="5" selected>Top 5</option><option value="10">Top 10</option></select>
+            <button class="btn" type="submit">Retrieve</button>
+          </form>
+        </div>
+        <div id="ret-out" class="hidden">
+          <p id="ret-sum" class="alert alert-success"></p>
+          <div class="card"><h3>Matching Records</h3><div class="table-wrap"><table id="ret-table"></table></div><p id="ret-disc" class="muted"></p></div>
+        </div>
+      </section>
+
+      <!-- 10. Intelligent Agents -->
+      <section id="sec-agents" class="section">
+        <div id="ag-cards" class="grid-cards"></div>
+        <div class="card"><h3>Report Agent Findings</h3><ul id="ag-findings"></ul></div>
+        <div class="card"><h3>Pattern Agent: Age Group vs Category</h3><div class="table-wrap"><table id="ag-table"></table></div></div>
+      </section>
+
+      <!-- 11. Responsible AI -->
+      <section id="sec-responsible-ai" class="section">
+        <div id="rai-cards" class="grid-cards"></div>
+        <div class="card"><h3>Limitations &amp; Bias Disclosures</h3><ul id="rai-limits"></ul></div>
+        <div id="rai-groups" class="grid-2"></div>
+      </section>
+
+      <!-- 12. Visualizations -->
+      <section id="sec-visualizations" class="section">
+        <div class="card"><h3>Numeric Correlation Matrix</h3><div class="table-wrap"><table id="viz-corr"></table></div></div>
+        <div id="viz-gallery" class="grid-2"></div>
+      </section>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+patient_id,age,age_group,sex,region,visit_date,visit_type,reported_symptoms,symptom_duration,symptom_days,reported_severity,severity_score,synthetic_condition_label,category,care_context_note,synthetic_treatment_category,treatment_record_status
+SYN0001,52,Adult,Male,North,2026-07-05,Follow-up,sore throat congestion,Medium,5,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0002,30,Adult,Male,South,2026-01-14,New,abdominal pain acidity,Long,12,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0003,7,Child,Female,East,2026-12-16,Follow-up,itching skin irritation,Medium,5,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0004,16,Child,Male,North,2026-07-10,New,breathing difficulty cough,Long,11,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0005,13,Child,Male,South,2026-07-17,Follow-up,knee pain swelling,Long,9,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0006,19,Adult,Male,North,2026-08-16,Follow-up,chest discomfort dizziness,Medium,4,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0007,23,Adult,Female,North,2026-07-12,Follow-up,chest discomfort dizziness,Medium,5,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0008,61,Senior,Female,South,2026-04-05,Follow-up,joint pain stiffness,Short,3,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0009,62,Senior,Male,South,2026-12-04,Follow-up,abdominal pain acidity,Long,9,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0010,9,Child,Female,North,2026-08-03,Follow-up,breathing difficulty cough,Long,8,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0011,58,Adult,Female,West,2026-06-21,Follow-up,cough fever,Medium,7,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0012,57,Adult,Male,South,2026-12-17,New,itching skin irritation,Short,3,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0013,6,Child,Female,East,2026-07-21,New,allergic rash,Long,11,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0014,30,Adult,Female,West,2026-06-13,Follow-up,headache dizziness,Medium,6,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0015,63,Senior,Female,West,2026-03-23,Follow-up,sneezing watery eyes,Long,11,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0016,13,Child,Male,East,2026-11-27,New,body ache tiredness,Long,13,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0017,21,Adult,Male,North,2026-11-21,New,fatigue thirst,Medium,7,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0018,30,Adult,Female,East,2026-11-13,Follow-up,back pain muscle ache,Medium,5,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0019,49,Adult,Female,South,2026-07-25,New,burning urination,Short,1,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0020,66,Senior,Male,North,2026-10-06,Follow-up,burning urination,Short,1,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0021,34,Adult,Male,East,2026-03-03,New,sneezing watery eyes,Long,8,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0022,10,Child,Female,South,2026-01-14,Follow-up,stomach pain nausea,Medium,6,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0023,49,Adult,Male,East,2026-10-13,New,body ache tiredness,Short,3,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0024,6,Child,Female,East,2026-02-17,Follow-up,burning urination,Short,1,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0025,51,Adult,Male,West,2026-01-19,New,lower abdominal discomfort,Short,3,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0026,28,Adult,Male,West,2026-11-09,New,headache fatigue,Short,2,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0027,61,Senior,Male,South,2026-11-16,New,body ache tiredness,Short,1,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0028,12,Child,Male,North,2026-05-13,Follow-up,headache dizziness,Medium,7,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0029,35,Adult,Male,East,2026-04-07,Follow-up,fatigue thirst,Medium,5,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0030,28,Adult,Female,West,2026-10-21,Follow-up,itching skin irritation,Long,11,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0031,66,Senior,Female,North,2026-08-14,Follow-up,cough fever,Medium,5,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0032,81,Senior,Female,East,2026-08-17,New,migraine sensitivity,Long,9,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0033,45,Adult,Female,North,2026-06-24,New,abdominal pain acidity,Long,14,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0034,36,Adult,Male,North,2026-10-07,New,sore throat congestion,Long,9,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0035,21,Adult,Male,West,2026-08-09,Follow-up,back pain muscle ache,Short,1,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0036,52,Adult,Male,North,2026-07-21,New,vomiting loose stools,Long,12,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0037,65,Senior,Male,East,2026-03-21,New,knee pain swelling,Medium,5,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0038,20,Adult,Male,South,2026-05-10,New,chest discomfort dizziness,Long,13,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0039,61,Senior,Female,East,2026-01-22,Follow-up,mild fever weakness,Medium,5,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0040,27,Adult,Male,South,2026-09-12,Follow-up,chest discomfort dizziness,Long,10,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0041,72,Senior,Male,East,2026-01-14,Follow-up,allergic rash,Short,3,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0042,7,Child,Female,North,2026-12-23,New,breathing difficulty cough,Medium,7,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0043,73,Senior,Female,North,2026-08-08,New,frequent urination fatigue,Short,3,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0044,41,Adult,Male,West,2026-06-22,New,mild fever weakness,Short,1,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0045,9,Child,Female,West,2026-11-11,New,stomach pain nausea,Long,14,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0046,38,Adult,Male,East,2026-09-02,Follow-up,palpitations fatigue,Medium,5,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0047,49,Adult,Male,East,2026-06-25,New,numbness tingling,Medium,7,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0048,46,Adult,Female,West,2026-09-22,Follow-up,vomiting loose stools,Medium,4,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0049,44,Adult,Male,West,2026-10-21,New,blood pressure concern,Short,1,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0050,78,Senior,Male,South,2026-04-18,Follow-up,abdominal pain acidity,Long,12,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0051,71,Senior,Female,West,2026-11-20,New,back pain muscle ache,Long,9,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0052,29,Adult,Female,North,2026-03-06,Follow-up,lower abdominal discomfort,Short,1,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0053,35,Adult,Female,West,2026-05-24,New,sore throat congestion,Medium,4,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0054,10,Child,Male,North,2026-10-12,Follow-up,blood pressure concern,Medium,4,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0055,67,Senior,Female,South,2026-03-13,Follow-up,sneezing watery eyes,Long,10,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0056,28,Adult,Female,East,2026-04-13,Follow-up,sore throat congestion,Long,9,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0057,53,Adult,Female,North,2026-01-27,New,headache fatigue,Medium,4,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0058,58,Adult,Female,South,2026-03-17,Follow-up,back pain muscle ache,Medium,5,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0059,24,Adult,Male,South,2026-06-13,Follow-up,vomiting loose stools,Long,12,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0060,73,Senior,Male,East,2026-06-18,New,numbness tingling,Long,12,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0061,48,Adult,Male,South,2026-06-02,New,back pain muscle ache,Long,11,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0062,56,Adult,Female,North,2026-03-11,Follow-up,body ache tiredness,Short,2,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0063,71,Senior,Female,South,2026-09-25,Follow-up,headache dizziness,Long,10,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0064,41,Adult,Female,West,2026-10-13,New,back pain muscle ache,Long,8,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0065,75,Senior,Female,East,2026-03-01,New,blood pressure concern,Long,10,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0066,84,Senior,Female,North,2026-07-19,New,abdominal pain acidity,Long,13,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0067,81,Senior,Female,South,2026-04-09,Follow-up,migraine sensitivity,Medium,5,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0068,21,Adult,Male,North,2026-01-18,Follow-up,abdominal pain acidity,Long,8,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0069,42,Adult,Male,West,2026-12-10,Follow-up,allergic rash,Medium,4,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0070,87,Senior,Male,West,2026-09-04,Follow-up,skin rash itching,Long,9,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0071,16,Child,Female,South,2026-12-26,Follow-up,headache dizziness,Long,9,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0072,14,Child,Male,East,2026-01-13,Follow-up,itching skin irritation,Long,8,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0073,26,Adult,Female,North,2026-07-17,Follow-up,joint pain stiffness,Short,2,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0074,51,Adult,Male,West,2026-06-23,New,frequent urination fatigue,Long,8,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0075,74,Senior,Female,South,2026-08-08,Follow-up,vomiting loose stools,Long,12,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0076,22,Adult,Female,North,2026-05-01,Follow-up,stomach pain nausea,Short,2,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0077,38,Adult,Male,North,2026-01-21,Follow-up,weight change tiredness,Long,13,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0078,12,Child,Female,West,2026-11-16,New,frequent urination discomfort,Medium,4,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0079,5,Child,Female,South,2026-04-09,Follow-up,back pain muscle ache,Long,14,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0080,67,Senior,Female,West,2026-07-23,Follow-up,lower abdominal discomfort,Medium,5,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0081,27,Adult,Male,East,2026-04-08,Follow-up,body ache tiredness,Short,2,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0082,66,Senior,Female,South,2026-04-19,New,abdominal pain acidity,Long,8,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0083,18,Adult,Female,North,2026-10-14,Follow-up,numbness tingling,Long,13,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0084,75,Senior,Female,West,2026-03-10,New,itching runny nose,Medium,6,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0085,9,Child,Female,North,2026-01-11,Follow-up,redness dry skin,Long,14,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0086,21,Adult,Female,South,2026-07-18,New,headache fatigue,Short,3,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0087,83,Senior,Female,West,2026-02-27,Follow-up,vomiting loose stools,Long,13,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0088,13,Child,Female,North,2026-03-21,Follow-up,vomiting loose stools,Long,9,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0089,56,Adult,Male,South,2026-05-20,New,numbness tingling,Long,14,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0090,82,Senior,Male,North,2026-04-18,Follow-up,lower abdominal discomfort,Long,8,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0091,45,Adult,Female,North,2026-01-02,Follow-up,joint pain stiffness,Medium,7,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0092,47,Adult,Male,South,2026-12-10,Follow-up,itching runny nose,Long,10,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0093,30,Adult,Female,West,2026-04-20,New,sore throat congestion,Short,1,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0094,40,Adult,Female,West,2026-07-10,Follow-up,sore throat congestion,Short,3,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0095,53,Adult,Female,West,2026-05-05,Follow-up,abdominal pain acidity,Long,13,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0096,57,Adult,Female,South,2026-09-14,New,redness dry skin,Short,3,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0097,38,Adult,Female,East,2026-01-22,Follow-up,abdominal pain acidity,Long,9,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0098,88,Senior,Male,West,2026-04-20,New,sore throat congestion,Long,11,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0099,57,Adult,Male,North,2026-05-25,New,itching skin irritation,Short,2,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0100,34,Adult,Female,West,2026-10-18,New,skin rash itching,Medium,6,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0101,63,Senior,Female,West,2026-02-17,New,headache fatigue,Long,11,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0102,35,Adult,Male,East,2026-09-28,New,mild fever weakness,Medium,6,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0103,24,Adult,Female,South,2026-10-15,Follow-up,weight change tiredness,Long,12,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0104,40,Adult,Male,South,2026-04-02,Follow-up,headache dizziness,Long,13,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0105,5,Child,Male,East,2026-10-07,Follow-up,frequent urination fatigue,Long,10,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0106,29,Adult,Male,South,2026-02-08,Follow-up,lower abdominal discomfort,Short,1,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0107,51,Adult,Male,West,2026-08-05,Follow-up,blood pressure concern,Medium,7,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0108,49,Adult,Male,North,2026-08-13,Follow-up,frequent urination discomfort,Long,8,High,3,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0109,88,Senior,Male,South,2026-10-05,Follow-up,joint pain stiffness,Long,11,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0110,79,Senior,Female,West,2026-09-21,Follow-up,headache dizziness,Medium,5,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0111,86,Senior,Male,East,2026-01-04,New,fatigue thirst,Short,3,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0112,31,Adult,Male,East,2026-11-16,New,sore throat congestion,Long,13,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0113,49,Adult,Female,East,2026-09-28,New,back pain muscle ache,Long,10,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0114,75,Senior,Female,East,2026-12-16,New,abdominal pain acidity,Short,3,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0115,87,Senior,Female,West,2026-07-10,New,stomach pain nausea,Long,9,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0116,18,Adult,Female,East,2026-06-21,Follow-up,abdominal pain acidity,Medium,6,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0117,88,Senior,Female,South,2026-05-14,New,knee pain swelling,Medium,4,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0118,5,Child,Male,North,2026-04-02,Follow-up,fatigue thirst,Long,8,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0119,64,Senior,Male,West,2026-06-28,New,body ache tiredness,Long,14,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0120,51,Adult,Female,East,2026-02-16,Follow-up,joint pain stiffness,Medium,5,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0121,17,Child,Male,South,2026-06-18,Follow-up,palpitations fatigue,Medium,7,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0122,42,Adult,Female,North,2026-06-07,Follow-up,sore throat congestion,Long,8,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0123,76,Senior,Male,South,2026-10-12,New,headache dizziness,Medium,4,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0124,27,Adult,Male,West,2026-08-26,New,numbness tingling,Long,14,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0125,80,Senior,Male,West,2026-03-07,Follow-up,burning urination,Long,14,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0126,13,Child,Female,West,2026-03-11,Follow-up,sore throat congestion,Medium,5,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0127,16,Child,Female,East,2026-06-07,New,skin rash itching,Short,1,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0128,7,Child,Male,South,2026-03-08,New,migraine sensitivity,Medium,4,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0129,59,Adult,Male,East,2026-03-18,New,headache fatigue,Medium,6,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0130,11,Child,Female,North,2026-07-24,Follow-up,burning urination,Long,11,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0131,37,Adult,Female,South,2026-06-03,New,sneezing watery eyes,Long,9,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0132,64,Senior,Female,North,2026-11-03,New,mild fever weakness,Long,13,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0133,58,Adult,Female,East,2026-02-23,New,breathing difficulty cough,Short,2,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0134,16,Child,Male,North,2026-02-11,New,fatigue thirst,Medium,7,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0135,26,Adult,Male,West,2026-09-15,New,cough fever,Long,11,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0136,20,Adult,Male,East,2026-10-23,Follow-up,vomiting loose stools,Long,11,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0137,13,Child,Male,East,2026-11-02,Follow-up,redness dry skin,Long,10,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0138,26,Adult,Male,North,2026-03-05,Follow-up,sore throat congestion,Short,2,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0139,27,Adult,Male,East,2026-04-27,New,itching runny nose,Medium,7,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0140,79,Senior,Male,West,2026-08-21,Follow-up,vomiting loose stools,Short,2,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0141,40,Adult,Male,East,2026-06-05,New,headache fatigue,Long,9,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0142,44,Adult,Male,South,2026-05-28,Follow-up,headache dizziness,Medium,5,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0143,45,Adult,Male,South,2026-06-15,Follow-up,abdominal pain acidity,Medium,4,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0144,25,Adult,Male,West,2026-08-12,Follow-up,abdominal pain acidity,Medium,7,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0145,58,Adult,Female,West,2026-08-23,Follow-up,breathing difficulty cough,Short,2,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0146,60,Senior,Female,West,2026-10-09,New,stomach pain nausea,Long,8,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0147,9,Child,Male,East,2026-02-21,New,skin rash itching,Long,10,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0148,35,Adult,Male,East,2026-04-09,Follow-up,skin rash itching,Medium,6,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0149,15,Child,Female,West,2026-07-15,New,redness dry skin,Medium,4,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0150,26,Adult,Female,North,2026-04-06,New,cough fever,Long,8,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0151,15,Child,Male,West,2026-09-19,New,skin rash itching,Medium,6,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0152,11,Child,Female,South,2026-03-17,New,mild fever weakness,Long,14,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0153,13,Child,Female,South,2026-01-21,Follow-up,body ache tiredness,Long,13,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0154,50,Adult,Male,South,2026-05-20,New,blood pressure concern,Medium,6,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0155,30,Adult,Female,North,2026-11-14,New,migraine sensitivity,Medium,5,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0156,70,Senior,Female,West,2026-10-27,New,itching skin irritation,Short,2,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0157,13,Child,Male,South,2026-02-20,Follow-up,allergic rash,Long,9,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0158,40,Adult,Female,North,2026-08-16,New,blood pressure concern,Medium,6,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0159,51,Adult,Male,North,2026-03-02,New,abdominal pain acidity,Short,3,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0160,7,Child,Female,South,2026-12-19,Follow-up,allergic rash,Short,3,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0161,12,Child,Female,North,2026-05-13,Follow-up,migraine sensitivity,Long,11,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0162,55,Adult,Female,South,2026-03-11,New,sneezing watery eyes,Medium,7,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0163,9,Child,Male,West,2026-02-11,New,cough fever,Long,13,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0164,45,Adult,Male,North,2026-09-24,Follow-up,joint pain stiffness,Long,8,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0165,22,Adult,Male,North,2026-03-20,New,weight change tiredness,Medium,6,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0166,16,Child,Female,North,2026-10-01,Follow-up,blood pressure concern,Medium,6,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0167,74,Senior,Male,South,2026-07-07,Follow-up,blood pressure concern,Long,10,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0168,6,Child,Female,West,2026-05-18,Follow-up,blood pressure concern,Medium,7,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0169,59,Adult,Male,East,2026-09-26,New,body ache tiredness,Short,3,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0170,83,Senior,Male,South,2026-11-26,New,sneezing watery eyes,Medium,4,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0171,45,Adult,Male,West,2026-01-18,Follow-up,sneezing watery eyes,Long,8,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0172,13,Child,Male,South,2026-04-20,New,stomach pain nausea,Long,10,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0173,13,Child,Male,North,2026-11-12,New,joint pain stiffness,Short,3,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0174,10,Child,Male,East,2026-07-01,Follow-up,stomach pain nausea,Long,13,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0175,23,Adult,Male,East,2026-04-14,Follow-up,itching skin irritation,Medium,4,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0176,65,Senior,Female,West,2026-12-27,New,itching skin irritation,Long,8,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0177,38,Adult,Male,North,2026-03-03,New,migraine sensitivity,Long,10,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0178,50,Adult,Female,South,2026-02-19,Follow-up,itching runny nose,Long,14,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0179,5,Child,Female,South,2026-01-26,Follow-up,burning urination,Medium,6,High,3,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0180,76,Senior,Male,East,2026-04-24,Follow-up,palpitations fatigue,Medium,5,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0181,47,Adult,Male,West,2026-11-05,Follow-up,fatigue thirst,Short,1,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0182,16,Child,Female,North,2026-04-26,Follow-up,headache fatigue,Short,3,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0183,14,Child,Female,West,2026-06-09,New,allergic rash,Short,1,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0184,50,Adult,Male,South,2026-11-21,New,itching runny nose,Medium,5,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0185,49,Adult,Male,South,2026-11-26,Follow-up,itching skin irritation,Long,9,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0186,69,Senior,Female,South,2026-11-28,Follow-up,joint pain stiffness,Long,11,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0187,20,Adult,Male,East,2026-01-01,Follow-up,frequent urination discomfort,Long,14,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0188,85,Senior,Female,East,2026-05-18,New,itching skin irritation,Short,2,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0189,14,Child,Male,North,2026-04-05,Follow-up,itching runny nose,Long,12,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0190,57,Adult,Male,East,2026-01-03,Follow-up,abdominal pain acidity,Long,11,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0191,42,Adult,Female,North,2026-01-12,New,back pain muscle ache,Long,9,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0192,50,Adult,Female,West,2026-07-20,New,abdominal pain acidity,Medium,6,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0193,87,Senior,Female,West,2026-08-19,Follow-up,mild fever weakness,Medium,4,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0194,49,Adult,Male,West,2026-06-04,New,back pain muscle ache,Medium,6,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0195,27,Adult,Male,South,2026-01-04,Follow-up,itching skin irritation,Medium,5,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0196,21,Adult,Female,North,2026-03-27,Follow-up,itching skin irritation,Long,8,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0197,85,Senior,Male,West,2026-11-04,New,fatigue thirst,Long,13,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0198,35,Adult,Male,West,2026-09-18,New,mild fever weakness,Long,12,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0199,79,Senior,Male,South,2026-12-10,New,lower abdominal discomfort,Long,14,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0200,37,Adult,Male,North,2026-06-05,Follow-up,knee pain swelling,Medium,7,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0201,82,Senior,Male,North,2026-02-10,New,sore throat congestion,Long,9,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0202,74,Senior,Male,West,2026-05-10,Follow-up,joint pain stiffness,Medium,7,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0203,44,Adult,Female,West,2026-08-05,Follow-up,itching skin irritation,Long,13,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0204,37,Adult,Male,East,2026-04-27,Follow-up,breathing difficulty cough,Short,3,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0205,46,Adult,Male,South,2026-06-19,Follow-up,itching skin irritation,Long,11,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0206,69,Senior,Female,North,2026-12-27,Follow-up,sneezing watery eyes,Long,11,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0207,32,Adult,Male,South,2026-08-08,New,chest discomfort dizziness,Medium,7,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0208,63,Senior,Male,West,2026-11-05,New,sore throat congestion,Medium,5,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0209,75,Senior,Female,North,2026-12-27,Follow-up,back pain muscle ache,Medium,5,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0210,40,Adult,Female,East,2026-02-15,Follow-up,vomiting loose stools,Long,12,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0211,74,Senior,Female,South,2026-01-03,New,itching runny nose,Short,3,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0212,5,Child,Male,West,2026-12-17,New,vomiting loose stools,Medium,7,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0213,61,Senior,Female,South,2026-04-24,New,burning urination,Medium,7,High,3,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0214,82,Senior,Male,East,2026-04-11,Follow-up,cough fever,Long,8,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0215,54,Adult,Male,West,2026-11-06,Follow-up,redness dry skin,Long,13,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0216,39,Adult,Female,South,2026-08-27,Follow-up,sore throat congestion,Short,1,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0217,14,Child,Male,North,2026-04-26,Follow-up,stomach pain nausea,Medium,7,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0218,64,Senior,Female,North,2026-10-09,Follow-up,breathing difficulty cough,Long,12,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0219,42,Adult,Female,South,2026-07-11,New,frequent urination discomfort,Medium,5,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0220,39,Adult,Female,East,2026-07-17,New,mild fever weakness,Medium,6,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0221,78,Senior,Male,West,2026-04-27,New,cough fever,Long,12,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0222,80,Senior,Female,North,2026-01-15,Follow-up,joint pain stiffness,Long,8,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0223,8,Child,Male,West,2026-11-10,New,headache fatigue,Medium,4,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0224,13,Child,Male,North,2026-08-22,New,numbness tingling,Long,11,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0225,51,Adult,Female,South,2026-11-25,New,lower abdominal discomfort,Long,11,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0226,22,Adult,Female,West,2026-02-04,Follow-up,sneezing watery eyes,Short,2,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0227,18,Adult,Male,South,2026-11-04,New,redness dry skin,Medium,4,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0228,14,Child,Female,East,2026-03-09,Follow-up,fatigue thirst,Medium,7,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0229,79,Senior,Female,South,2026-05-06,Follow-up,fatigue thirst,Long,10,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0230,55,Adult,Female,East,2026-06-16,Follow-up,vomiting loose stools,Short,2,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0231,27,Adult,Male,North,2026-07-09,Follow-up,abdominal pain acidity,Long,13,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0232,6,Child,Male,East,2026-06-24,Follow-up,allergic rash,Medium,7,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0233,73,Senior,Male,South,2026-10-17,New,abdominal pain acidity,Medium,7,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0234,81,Senior,Female,East,2026-09-17,New,body ache tiredness,Medium,7,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0235,68,Senior,Male,East,2026-04-09,Follow-up,breathing difficulty cough,Long,11,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0236,22,Adult,Male,North,2026-08-23,New,skin rash itching,Medium,5,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0237,40,Adult,Male,North,2026-10-27,New,redness dry skin,Short,2,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0238,74,Senior,Female,North,2026-11-02,Follow-up,headache fatigue,Medium,4,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0239,70,Senior,Female,East,2026-07-24,Follow-up,allergic rash,Short,2,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0240,45,Adult,Female,East,2026-01-22,New,numbness tingling,Short,1,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0241,11,Child,Female,East,2026-03-03,Follow-up,cough fever,Medium,7,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0242,60,Senior,Female,East,2026-01-26,New,migraine sensitivity,Long,12,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0243,56,Adult,Female,North,2026-04-03,Follow-up,skin rash itching,Long,9,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0244,17,Child,Female,South,2026-03-05,New,migraine sensitivity,Long,12,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0245,50,Adult,Male,West,2026-12-20,Follow-up,vomiting loose stools,Long,9,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0246,64,Senior,Female,South,2026-04-05,Follow-up,redness dry skin,Long,8,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0247,37,Adult,Male,East,2026-02-09,New,migraine sensitivity,Long,8,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0248,73,Senior,Male,West,2026-02-08,New,allergic rash,Long,12,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0249,18,Adult,Male,North,2026-02-22,Follow-up,numbness tingling,Medium,7,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0250,19,Adult,Female,South,2026-08-13,New,weight change tiredness,Long,9,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0251,88,Senior,Female,East,2026-07-18,Follow-up,vomiting loose stools,Long,11,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0252,12,Child,Female,North,2026-02-16,Follow-up,itching runny nose,Long,10,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0253,8,Child,Female,East,2026-03-06,Follow-up,joint pain stiffness,Short,2,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0254,72,Senior,Female,East,2026-08-03,New,joint pain stiffness,Short,2,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0255,55,Adult,Female,North,2026-06-20,Follow-up,stomach pain nausea,Short,1,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0256,52,Adult,Female,North,2026-06-10,New,allergic rash,Long,13,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0257,61,Senior,Female,North,2026-11-02,Follow-up,stomach pain nausea,Short,1,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0258,37,Adult,Male,East,2026-07-13,New,cough fever,Medium,7,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0259,75,Senior,Male,East,2026-09-24,New,cough fever,Long,12,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0260,67,Senior,Male,East,2026-12-02,New,redness dry skin,Long,9,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0261,64,Senior,Male,West,2026-08-03,New,back pain muscle ache,Short,2,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0262,75,Senior,Male,South,2026-12-06,Follow-up,vomiting loose stools,Medium,6,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0263,81,Senior,Female,West,2026-09-11,New,redness dry skin,Medium,4,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0264,26,Adult,Male,West,2026-07-05,Follow-up,frequent urination fatigue,Long,8,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0265,78,Senior,Male,East,2026-02-16,New,vomiting loose stools,Long,8,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0266,63,Senior,Female,North,2026-10-24,New,frequent urination fatigue,Long,9,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0267,50,Adult,Female,North,2026-12-05,New,sore throat congestion,Short,1,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0268,82,Senior,Female,North,2026-12-27,New,chest discomfort dizziness,Short,3,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0269,8,Child,Female,West,2026-07-13,Follow-up,sore throat congestion,Long,9,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0270,81,Senior,Male,South,2026-12-13,New,frequent urination fatigue,Long,10,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0271,18,Adult,Female,North,2026-11-07,Follow-up,burning urination,Medium,6,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0272,26,Adult,Male,North,2026-05-25,Follow-up,headache dizziness,Medium,6,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0273,12,Child,Male,South,2026-02-02,Follow-up,redness dry skin,Short,2,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0274,75,Senior,Female,West,2026-05-21,Follow-up,itching runny nose,Long,8,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0275,88,Senior,Male,West,2026-06-17,New,itching skin irritation,Long,12,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0276,51,Adult,Female,North,2026-01-21,Follow-up,breathing difficulty cough,Short,1,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0277,21,Adult,Male,East,2026-11-11,Follow-up,vomiting loose stools,Long,9,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0278,35,Adult,Male,South,2026-05-02,Follow-up,mild fever weakness,Short,1,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0279,71,Senior,Female,East,2026-08-09,Follow-up,palpitations fatigue,Short,2,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0280,48,Adult,Female,North,2026-09-08,New,mild fever weakness,Short,3,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0281,38,Adult,Female,West,2026-05-24,Follow-up,headache fatigue,Long,10,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0282,86,Senior,Female,North,2026-10-28,New,blood pressure concern,Medium,6,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0283,56,Adult,Male,West,2026-06-13,Follow-up,palpitations fatigue,Medium,5,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0284,20,Adult,Male,East,2026-10-05,New,breathing difficulty cough,Long,11,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0285,16,Child,Female,West,2026-04-21,New,itching skin irritation,Long,12,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0286,80,Senior,Female,West,2026-09-15,New,body ache tiredness,Long,12,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0287,78,Senior,Male,North,2026-10-13,New,sore throat congestion,Medium,5,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0288,20,Adult,Female,South,2026-02-24,Follow-up,skin rash itching,Medium,4,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0289,84,Senior,Female,South,2026-03-03,New,burning urination,Long,13,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0290,77,Senior,Female,South,2026-11-22,New,body ache tiredness,Long,13,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0291,74,Senior,Female,North,2026-04-04,Follow-up,migraine sensitivity,Medium,6,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0292,10,Child,Female,East,2026-08-23,Follow-up,breathing difficulty cough,Long,14,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0293,18,Adult,Male,East,2026-05-23,Follow-up,skin rash itching,Short,2,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0294,36,Adult,Male,East,2026-07-14,New,chest discomfort dizziness,Long,12,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0295,42,Adult,Male,West,2026-05-26,New,migraine sensitivity,Medium,5,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0296,73,Senior,Male,East,2026-04-04,New,sore throat congestion,Medium,5,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0297,85,Senior,Male,South,2026-10-20,New,body ache tiredness,Medium,7,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0298,33,Adult,Female,West,2026-06-04,New,headache fatigue,Medium,4,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0299,69,Senior,Male,South,2026-05-11,New,migraine sensitivity,Short,3,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0300,12,Child,Female,South,2026-11-07,Follow-up,allergic rash,Medium,7,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0301,42,Adult,Male,South,2026-06-07,New,body ache tiredness,Medium,7,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0302,13,Child,Male,West,2026-05-07,New,mild fever weakness,Long,10,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0303,86,Senior,Male,South,2026-01-03,New,vomiting loose stools,Long,13,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0304,80,Senior,Male,West,2026-05-04,New,body ache tiredness,Long,8,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0305,79,Senior,Female,South,2026-07-22,New,stomach pain nausea,Long,13,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0306,49,Adult,Male,South,2026-08-09,Follow-up,headache fatigue,Medium,6,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0307,81,Senior,Male,North,2026-08-21,Follow-up,joint pain stiffness,Medium,5,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0308,36,Adult,Male,North,2026-04-04,Follow-up,mild fever weakness,Medium,5,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0309,25,Adult,Male,East,2026-09-22,New,body ache tiredness,Medium,5,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0310,8,Child,Male,South,2026-03-06,Follow-up,cough fever,Long,11,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0311,34,Adult,Male,North,2026-01-03,Follow-up,cough fever,Long,13,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0312,33,Adult,Male,South,2026-01-21,Follow-up,allergic rash,Medium,6,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0313,81,Senior,Male,North,2026-07-28,Follow-up,back pain muscle ache,Medium,4,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0314,36,Adult,Female,South,2026-03-24,New,cough fever,Medium,6,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0315,66,Senior,Male,East,2026-10-01,New,numbness tingling,Medium,5,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0316,28,Adult,Female,North,2026-08-13,Follow-up,frequent urination fatigue,Short,1,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0317,48,Adult,Male,North,2026-06-16,Follow-up,back pain muscle ache,Long,8,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0318,82,Senior,Female,West,2026-01-16,Follow-up,skin rash itching,Long,10,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0319,57,Adult,Female,West,2026-03-13,Follow-up,frequent urination discomfort,Short,3,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0320,83,Senior,Male,East,2026-11-03,Follow-up,migraine sensitivity,Medium,6,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0321,15,Child,Female,West,2026-01-06,New,knee pain swelling,Long,10,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0322,59,Adult,Female,South,2026-05-24,Follow-up,chest discomfort dizziness,Long,11,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0323,20,Adult,Female,West,2026-08-18,Follow-up,breathing difficulty cough,Long,8,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0324,53,Adult,Male,North,2026-06-02,Follow-up,abdominal pain acidity,Short,3,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0325,45,Adult,Female,West,2026-09-23,New,allergic rash,Long,12,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0326,31,Adult,Male,East,2026-08-25,New,frequent urination fatigue,Medium,5,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0327,34,Adult,Female,South,2026-03-01,Follow-up,sore throat congestion,Short,2,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0328,77,Senior,Female,South,2026-05-06,New,itching skin irritation,Medium,6,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0329,15,Child,Female,South,2026-07-24,Follow-up,knee pain swelling,Medium,4,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0330,27,Adult,Male,North,2026-02-08,New,sneezing watery eyes,Long,9,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0331,86,Senior,Male,East,2026-04-03,Follow-up,mild fever weakness,Medium,5,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0332,63,Senior,Male,East,2026-01-03,New,numbness tingling,Short,3,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0333,49,Adult,Female,West,2026-10-28,Follow-up,mild fever weakness,Short,2,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0334,19,Adult,Male,West,2026-11-14,New,headache dizziness,Long,13,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0335,55,Adult,Male,West,2026-08-22,Follow-up,numbness tingling,Long,10,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0336,63,Senior,Female,South,2026-07-13,New,breathing difficulty cough,Long,12,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0337,80,Senior,Male,West,2026-06-07,New,back pain muscle ache,Medium,6,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0338,41,Adult,Male,South,2026-10-07,Follow-up,palpitations fatigue,Long,10,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0339,63,Senior,Female,North,2026-06-11,Follow-up,breathing difficulty cough,Medium,5,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0340,83,Senior,Female,South,2026-06-10,New,allergic rash,Long,13,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0341,45,Adult,Female,South,2026-08-19,New,weight change tiredness,Medium,4,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0342,57,Adult,Female,West,2026-03-18,Follow-up,itching runny nose,Medium,6,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0343,70,Senior,Female,South,2026-04-25,New,abdominal pain acidity,Long,9,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0344,71,Senior,Female,North,2026-08-02,New,skin rash itching,Medium,7,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0345,81,Senior,Male,South,2026-03-22,New,allergic rash,Medium,4,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0346,42,Adult,Female,West,2026-01-20,Follow-up,stomach pain nausea,Medium,7,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0347,67,Senior,Male,South,2026-01-01,New,sore throat congestion,Short,1,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0348,52,Adult,Female,North,2026-09-23,New,numbness tingling,Medium,7,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0349,10,Child,Male,East,2026-06-10,Follow-up,body ache tiredness,Short,3,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0350,83,Senior,Female,South,2026-12-27,Follow-up,itching runny nose,Short,3,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0351,80,Senior,Female,North,2026-09-02,Follow-up,numbness tingling,Medium,6,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0352,13,Child,Female,North,2026-04-27,Follow-up,redness dry skin,Long,12,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0353,86,Senior,Male,West,2026-08-25,New,migraine sensitivity,Long,11,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0354,60,Senior,Female,West,2026-07-25,New,mild fever weakness,Medium,5,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0355,32,Adult,Female,West,2026-05-18,Follow-up,itching runny nose,Long,11,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0356,25,Adult,Female,North,2026-04-02,Follow-up,numbness tingling,Long,11,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0357,32,Adult,Male,South,2026-05-03,New,itching skin irritation,Long,12,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0358,57,Adult,Male,North,2026-10-28,New,headache fatigue,Long,8,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0359,37,Adult,Male,West,2026-07-20,Follow-up,breathing difficulty cough,Long,14,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0360,18,Adult,Male,East,2026-04-08,New,body ache tiredness,Long,10,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0361,46,Adult,Male,North,2026-10-03,New,headache fatigue,Long,11,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0362,17,Child,Male,East,2026-09-23,New,palpitations fatigue,Medium,4,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0363,25,Adult,Male,North,2026-03-20,Follow-up,joint pain stiffness,Long,14,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0364,75,Senior,Female,East,2026-08-26,Follow-up,back pain muscle ache,Long,14,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0365,59,Adult,Female,South,2026-05-21,New,palpitations fatigue,Long,14,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0366,63,Senior,Female,West,2026-07-02,New,chest discomfort dizziness,Long,11,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0367,30,Adult,Female,East,2026-07-08,New,stomach pain nausea,Long,14,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0368,84,Senior,Female,West,2026-12-09,New,palpitations fatigue,Long,12,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0369,63,Senior,Female,West,2026-02-21,New,sore throat congestion,Short,1,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0370,79,Senior,Male,North,2026-08-24,Follow-up,breathing difficulty cough,Long,11,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0371,60,Senior,Female,South,2026-02-04,New,fatigue thirst,Short,1,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0372,78,Senior,Male,South,2026-07-26,New,sore throat congestion,Short,1,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0373,44,Adult,Male,South,2026-01-22,Follow-up,allergic rash,Medium,5,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0374,31,Adult,Female,West,2026-10-04,New,back pain muscle ache,Long,14,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0375,39,Adult,Male,North,2026-09-18,Follow-up,breathing difficulty cough,Medium,5,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0376,65,Senior,Female,South,2026-05-14,Follow-up,allergic rash,Long,12,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0377,38,Adult,Female,West,2026-04-07,New,blood pressure concern,Long,8,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0378,7,Child,Female,East,2026-07-22,New,skin rash itching,Short,3,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0379,74,Senior,Female,South,2026-07-27,Follow-up,mild fever weakness,Long,9,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0380,52,Adult,Female,South,2026-10-15,Follow-up,stomach pain nausea,Short,2,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0381,39,Adult,Female,North,2026-05-11,New,sore throat congestion,Short,1,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0382,23,Adult,Male,East,2026-10-15,New,itching skin irritation,Long,13,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0383,85,Senior,Male,East,2026-10-09,Follow-up,back pain muscle ache,Long,9,Low,1,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Pending
+SYN0384,76,Senior,Male,East,2026-08-12,New,skin rash itching,Medium,7,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0385,10,Child,Female,North,2026-06-23,Follow-up,allergic rash,Medium,5,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0386,45,Adult,Male,North,2026-05-08,New,frequent urination discomfort,Medium,7,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0387,34,Adult,Female,North,2026-11-01,Follow-up,headache fatigue,Short,2,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0388,77,Senior,Male,East,2026-03-25,Follow-up,redness dry skin,Short,2,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0389,33,Adult,Female,West,2026-07-25,New,frequent urination discomfort,Medium,7,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0390,67,Senior,Male,West,2026-04-25,New,cough fever,Medium,4,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0391,7,Child,Male,West,2026-03-03,Follow-up,headache dizziness,Medium,5,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0392,45,Adult,Male,East,2026-07-16,New,palpitations fatigue,Long,8,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0393,68,Senior,Male,North,2026-01-17,New,sore throat congestion,Medium,7,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0394,65,Senior,Female,East,2026-12-27,New,cough fever,Long,12,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0395,80,Senior,Female,South,2026-02-25,New,sore throat congestion,Medium,5,High,3,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0396,71,Senior,Male,North,2026-01-16,Follow-up,headache fatigue,Short,3,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0397,32,Adult,Female,North,2026-03-22,Follow-up,chest discomfort dizziness,Medium,5,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0398,79,Senior,Male,North,2026-08-19,New,abdominal pain acidity,Short,1,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0399,64,Senior,Female,North,2026-05-13,Follow-up,sore throat congestion,Long,13,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0400,24,Adult,Female,West,2026-12-16,New,migraine sensitivity,Long,9,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0401,16,Child,Female,East,2026-01-06,Follow-up,burning urination,Long,8,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0402,57,Adult,Female,West,2026-06-11,New,migraine sensitivity,Long,9,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0403,38,Adult,Male,North,2026-10-01,New,stomach pain nausea,Long,8,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0404,84,Senior,Male,East,2026-07-01,Follow-up,chest discomfort dizziness,Short,2,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0405,15,Child,Male,South,2026-10-21,New,migraine sensitivity,Long,11,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0406,68,Senior,Male,East,2026-01-13,New,blood pressure concern,Long,13,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0407,79,Senior,Male,North,2026-12-28,Follow-up,itching skin irritation,Long,12,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0408,27,Adult,Female,East,2026-03-13,New,chest discomfort dizziness,Long,10,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0409,30,Adult,Male,West,2026-12-18,New,vomiting loose stools,Long,12,High,3,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0410,21,Adult,Female,South,2026-05-26,New,allergic rash,Medium,7,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0411,55,Adult,Female,North,2026-04-27,New,sore throat congestion,Short,1,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0412,65,Senior,Male,South,2026-06-15,New,redness dry skin,Long,13,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0413,9,Child,Male,North,2026-03-05,New,lower abdominal discomfort,Long,8,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0414,9,Child,Male,West,2026-11-12,New,back pain muscle ache,Medium,7,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0415,26,Adult,Female,West,2026-06-13,New,skin rash itching,Long,14,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0416,16,Child,Female,North,2026-05-05,New,mild fever weakness,Long,9,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0417,34,Adult,Female,West,2026-08-26,Follow-up,skin rash itching,Medium,7,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0418,76,Senior,Male,East,2026-08-23,New,frequent urination discomfort,Long,13,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Pending
+SYN0419,54,Adult,Female,South,2026-10-22,New,chest discomfort dizziness,Long,10,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0420,36,Adult,Female,North,2026-02-03,Follow-up,blood pressure concern,Long,8,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0421,67,Senior,Female,East,2026-05-07,New,frequent urination fatigue,Long,11,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0422,9,Child,Female,South,2026-04-03,Follow-up,cough fever,Medium,6,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0423,23,Adult,Female,North,2026-08-26,Follow-up,numbness tingling,Short,3,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0424,79,Senior,Male,North,2026-09-03,Follow-up,fatigue thirst,Long,10,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0425,49,Adult,Male,South,2026-05-22,Follow-up,chest discomfort dizziness,Long,13,Low,1,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Recorded
+SYN0426,12,Child,Male,East,2026-08-24,Follow-up,sneezing watery eyes,Long,11,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0427,32,Adult,Male,East,2026-01-06,New,redness dry skin,Long,11,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0428,84,Senior,Male,South,2026-02-23,Follow-up,numbness tingling,Long,10,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0429,62,Senior,Female,West,2026-11-08,Follow-up,body ache tiredness,Medium,7,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Pending
+SYN0430,51,Adult,Female,West,2026-12-10,Follow-up,itching skin irritation,Medium,4,High,3,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0431,43,Adult,Male,West,2026-08-15,New,headache fatigue,Long,11,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0432,73,Senior,Male,West,2026-09-25,New,skin rash itching,Long,9,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
+SYN0433,12,Child,Male,South,2026-02-10,New,lower abdominal discomfort,Long,8,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0434,88,Senior,Female,East,2026-01-14,Follow-up,vomiting loose stools,Long,11,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0435,48,Adult,Female,East,2026-03-05,Follow-up,numbness tingling,Short,2,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0436,84,Senior,Male,West,2026-08-02,Follow-up,lower abdominal discomfort,Medium,4,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0437,31,Adult,Male,West,2026-05-02,Follow-up,redness dry skin,Long,14,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0438,65,Senior,Male,West,2026-09-09,Follow-up,breathing difficulty cough,Short,1,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0439,9,Child,Female,West,2026-01-18,Follow-up,headache dizziness,Long,13,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0440,15,Child,Male,East,2026-03-10,New,blood pressure concern,Medium,5,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0441,57,Adult,Male,West,2026-07-06,New,headache fatigue,Long,14,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0442,85,Senior,Female,North,2026-11-07,New,cough fever,Medium,5,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0443,88,Senior,Male,East,2026-09-27,Follow-up,headache fatigue,Short,3,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0444,51,Adult,Male,East,2026-01-05,New,allergic rash,Short,3,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0445,40,Adult,Male,North,2026-05-25,Follow-up,numbness tingling,Long,10,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0446,28,Adult,Male,South,2026-01-07,Follow-up,joint pain stiffness,Long,9,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0447,17,Child,Male,North,2026-03-05,New,numbness tingling,Long,13,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0448,19,Adult,Female,North,2026-01-15,Follow-up,chest discomfort dizziness,Short,2,Medium,2,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0449,87,Senior,Male,South,2026-01-19,New,weight change tiredness,Medium,5,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Recorded
+SYN0450,84,Senior,Female,West,2026-12-21,New,abdominal pain acidity,Long,10,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0451,63,Senior,Male,South,2026-08-04,New,mild fever weakness,Medium,5,Low,1,General,General,Educational synthetic record for general pattern review,General_Care,Recorded
+SYN0452,71,Senior,Female,South,2026-02-15,New,weight change tiredness,Long,11,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0453,14,Child,Male,North,2026-12-22,Follow-up,redness dry skin,Long,14,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Recorded
+SYN0454,81,Senior,Female,North,2026-08-16,Follow-up,headache fatigue,Long,13,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0455,11,Child,Male,West,2026-05-26,New,migraine sensitivity,Long,9,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0456,65,Senior,Female,West,2026-03-09,New,redness dry skin,Long,12,Medium,2,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Pending
+SYN0457,25,Adult,Male,South,2026-06-09,New,frequent urination fatigue,Long,8,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0458,35,Adult,Female,East,2026-07-10,Follow-up,migraine sensitivity,Medium,4,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Recorded
+SYN0459,57,Adult,Male,South,2026-08-10,New,sneezing watery eyes,Long,9,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0460,72,Senior,Female,East,2026-06-21,New,burning urination,Short,1,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0461,48,Adult,Male,South,2026-09-07,New,vomiting loose stools,Short,1,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Pending
+SYN0462,48,Adult,Female,North,2026-02-21,New,headache dizziness,Medium,5,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Completed
+SYN0463,51,Adult,Male,West,2026-06-01,Follow-up,sneezing watery eyes,Medium,4,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0464,56,Adult,Male,East,2026-01-06,New,headache dizziness,Long,13,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0465,51,Adult,Male,North,2026-08-15,New,sore throat congestion,Long,11,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0466,83,Senior,Female,North,2026-07-09,Follow-up,lower abdominal discomfort,Long,8,Medium,2,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0467,38,Adult,Male,South,2026-02-01,Follow-up,weight change tiredness,Short,1,High,3,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0468,87,Senior,Male,North,2026-09-22,Follow-up,chest discomfort dizziness,Medium,6,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Pending
+SYN0469,31,Adult,Male,East,2026-09-10,Follow-up,itching runny nose,Long,14,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0470,71,Senior,Male,West,2026-05-25,New,frequent urination fatigue,Long,10,Low,1,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Completed
+SYN0471,59,Adult,Female,South,2026-02-14,New,weight change tiredness,Long,13,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0472,62,Senior,Female,West,2026-11-24,New,sneezing watery eyes,Medium,6,Medium,2,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Recorded
+SYN0473,39,Adult,Female,North,2026-04-23,New,sneezing watery eyes,Medium,7,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0474,70,Senior,Female,West,2026-11-20,New,chest discomfort dizziness,Long,12,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0475,7,Child,Male,East,2026-09-04,Follow-up,abdominal pain acidity,Medium,5,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0476,25,Adult,Male,West,2026-03-12,New,sneezing watery eyes,Long,8,High,3,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0477,88,Senior,Female,North,2026-07-07,Follow-up,abdominal pain acidity,Medium,4,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0478,26,Adult,Male,West,2026-03-24,New,itching runny nose,Long,9,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Pending
+SYN0479,68,Senior,Male,West,2026-02-17,New,breathing difficulty cough,Long,14,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0480,84,Senior,Male,West,2026-01-25,Follow-up,stomach pain nausea,Medium,4,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Recorded
+SYN0481,15,Child,Female,North,2026-02-12,New,breathing difficulty cough,Long,14,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Completed
+SYN0482,80,Senior,Male,West,2026-07-13,New,numbness tingling,Long,11,Medium,2,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0483,31,Adult,Male,West,2026-02-18,Follow-up,knee pain swelling,Medium,4,Medium,2,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Completed
+SYN0484,15,Child,Male,South,2026-08-22,Follow-up,body ache tiredness,Short,2,High,3,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0485,47,Adult,Male,North,2026-09-08,New,sneezing watery eyes,Short,2,Low,1,Allergy,Allergy,Educational synthetic record for allergy pattern review,Allergy_Care,Completed
+SYN0486,30,Adult,Female,West,2026-01-22,New,chest discomfort dizziness,Short,1,High,3,Cardiovascular,Cardiovascular,Educational synthetic record for cardiovascular pattern review,Cardiac_Review,Completed
+SYN0487,22,Adult,Female,West,2026-03-05,New,back pain muscle ache,Medium,4,High,3,Musculoskeletal,Musculoskeletal,Educational synthetic record for musculoskeletal pattern review,Mobility_Care,Recorded
+SYN0488,25,Adult,Male,South,2026-02-22,New,numbness tingling,Long,13,High,3,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0489,69,Senior,Male,West,2026-08-07,New,lower abdominal discomfort,Long,9,Low,1,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Recorded
+SYN0490,30,Adult,Female,North,2026-07-09,New,burning urination,Long,13,High,3,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0491,67,Senior,Male,West,2026-02-22,Follow-up,headache fatigue,Long,8,Medium,2,General,General,Educational synthetic record for general pattern review,General_Care,Completed
+SYN0492,10,Child,Female,East,2026-10-20,New,headache dizziness,Long,10,Low,1,Neurological,Neurological,Educational synthetic record for neurological pattern review,Neurology_Review,Pending
+SYN0493,86,Senior,Female,East,2026-08-23,New,fatigue thirst,Short,3,Medium,2,Endocrine,Endocrine,Educational synthetic record for endocrine pattern review,Endocrine_Followup,Pending
+SYN0494,75,Senior,Female,West,2026-11-05,Follow-up,cough fever,Long,11,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0495,13,Child,Male,North,2026-02-26,New,cough fever,Medium,4,Low,1,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Pending
+SYN0496,14,Child,Male,East,2026-10-16,New,breathing difficulty cough,Long,8,Medium,2,Respiratory,Respiratory,Educational synthetic record for respiratory pattern review,Respiratory_Care,Recorded
+SYN0497,82,Senior,Male,East,2026-08-11,Follow-up,abdominal pain acidity,Long,9,Low,1,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0498,33,Adult,Female,North,2026-11-14,Follow-up,lower abdominal discomfort,Long,14,High,3,Urinary,Urinary,Educational synthetic record for urinary pattern review,Urinary_Care,Completed
+SYN0499,59,Adult,Female,West,2026-06-22,New,vomiting loose stools,Long,8,Medium,2,Gastrointestinal,Gastrointestinal,Educational synthetic record for gastrointestinal pattern review,Digestive_Care,Completed
+SYN0500,31,Adult,Female,South,2026-06-26,Follow-up,itching skin irritation,Long,11,Low,1,Dermatological,Dermatological,Educational synthetic record for dermatological pattern review,Skin_Care,Completed
