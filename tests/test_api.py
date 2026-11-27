@@ -58,11 +58,23 @@ class FlaskApiTests(unittest.TestCase):
             self.assertEqual(bad_alg.status_code, 400)
 
     def test_knowledge_endpoint(self):
-        res = self.client.post("/api/knowledge", json={"patient_id": "SYN0001"})
-        self.assertEqual(res.status_code, 200)
-        data = res.get_json()
-        self.assertEqual(data["patient_id"], "SYN0001")
-        self.assertGreaterEqual(data["triggered_count"], 1)
+        expected_status_rules = {
+            "SYN0001": "R4",  # Pending
+            "SYN0002": "R5",  # Recorded
+            "SYN0004": "R6",  # Completed
+        }
+        for pid, expected_rule_id in expected_status_rules.items():
+            res = self.client.post("/api/knowledge", json={"patient_id": pid})
+            self.assertEqual(res.status_code, 200)
+            data = res.get_json()
+            self.assertEqual(data["patient_id"], pid)
+            self.assertTrue(data["suggested_treatment"])
+            self.assertGreaterEqual(data["triggered_count"], 1)
+            rule_ids = {r["rule_id"] for r in data["triggered_rules"]}
+            self.assertIn(expected_rule_id, rule_ids)
+            self.assertIn("R7", rule_ids)
+            for r in data["triggered_rules"]:
+                self.assertTrue(r["suggestion"].startswith("THEN "))
 
         missing = self.client.post("/api/knowledge", json={"patient_id": "SYN9999"})
         self.assertEqual(missing.status_code, 404)

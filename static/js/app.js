@@ -161,10 +161,10 @@ async function runSearch(e) {
 async function runKnowledge(e) {
   if (e) e.preventDefault();
   const r = await api("/api/knowledge", { patient_id: $("k-id").value });
-  renderCards("k-cards", [["Patient ID", r.patient_id], ["Triggered", r.triggered_count], ["Age 75th Pct", `${r.thresholds.age_75th_percentile} yrs`], ["Days 75th Pct", `${r.thresholds.symptom_days_75th_percentile} d`]]);
+  renderCards("k-cards", [["Patient ID", r.patient_id], ["Suggested Care (Synthetic)", r.suggested_treatment || "-"], ["Triggered", r.triggered_count], ["Age 75th Pct", `${r.thresholds.age_75th_percentile} yrs`], ["Days 75th Pct", `${r.thresholds.symptom_days_75th_percentile} d`]]);
   renderTable("k-table", ["Field", "Value"], Object.entries(r.record));
   $("k-rules").innerHTML = r.triggered_rules.length
-    ? r.triggered_rules.map((x) => `<div class="rule-box"><strong>${esc(x.rule_id)}: ${esc(x.rule)}</strong><div class="muted">${esc(x.condition)}</div><div class="muted">THEN flag "${esc(x.rule)}"${x.explanation ? ` — ${esc(x.explanation)}` : ""}</div><div><strong>Evidence:</strong> ${esc(x.evidence)}</div></div>`).join("")
+    ? r.triggered_rules.map((x) => `<div class="rule-box"><strong>${esc(x.rule_id)}: ${esc(x.rule)}</strong><div class="muted">${esc(x.condition)}</div><div>${esc(x.suggestion || "")}</div><div class="muted">Evidence: ${esc(x.evidence)}${x.explanation ? ` — ${esc(x.explanation)}` : ""}</div></div>`).join("")
     : '<p class="alert alert-info">No data-review rules triggered for this record.</p>';
   $("k-note").textContent = r.note;
   $("k-out").classList.remove("hidden");
