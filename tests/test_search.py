@@ -7,8 +7,6 @@ from healthcare_ai.search import (
     graph_stats,
     bfs,
     dfs,
-    uniform_cost,
-    greedy_best_first,
     a_star,
     run_search_analysis,
 )
@@ -37,20 +35,19 @@ class SearchTests(unittest.TestCase):
                 self.assertGreaterEqual(cost, 1.0)
 
     def test_all_algorithms_find_valid_paths(self):
-        for algorithm in (bfs, dfs, greedy_best_first):
+        for algorithm in (bfs, dfs):
             path = algorithm(self.graph, "P1", "P4")
             self.assertEqual(path[0], "P1")
             self.assertEqual(path[-1], "P4")
             self.assertTrue(all(path[i + 1] in dict(self.graph[path[i]]) for i in range(len(path) - 1)))
-        for algorithm in (uniform_cost, a_star):
-            path, cost = algorithm(self.graph, "P1", "P4")
-            self.assertEqual(path[0], "P1")
-            self.assertEqual(path[-1], "P4")
-            self.assertGreater(cost, 0)
+        path, cost = a_star(self.graph, "P1", "P4")
+        self.assertEqual(path[0], "P1")
+        self.assertEqual(path[-1], "P4")
+        self.assertGreater(cost, 0)
 
     def test_start_equals_goal(self):
         self.assertEqual(bfs(self.graph, "P1", "P1"), ["P1"])
-        self.assertEqual(uniform_cost(self.graph, "P1", "P1"), (["P1"], 0.0))
+        self.assertEqual(a_star(self.graph, "P1", "P1"), (["P1"], 0.0))
 
     def test_unknown_node_is_reported(self):
         with self.assertRaises(ValueError):
@@ -61,7 +58,7 @@ class SearchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_patient_graph(duplicate)
 
-    def test_real_csv_500_node_graph_all_five_algorithms(self):
+    def test_real_csv_500_node_graph_all_three_algorithms(self):
         csv_path = Path(__file__).resolve().parent.parent / "data" / "healthcare_records.csv"
         df = pd.read_csv(csv_path)
         full_graph = build_patient_graph(df, neighbors=6)
@@ -69,16 +66,16 @@ class SearchTests(unittest.TestCase):
         self.assertEqual(stats["nodes"], 500)
         self.assertEqual(stats["components"], 1)
 
-        ucs_res = run_search_analysis(full_graph, df, "SYN0001", "SYN0020", "ucs")
-        astar_res = run_search_analysis(full_graph, df, "SYN0001", "SYN0020", "astar")
-        self.assertAlmostEqual(ucs_res["total_cost"], astar_res["total_cost"], places=3)
-
-        for alg in ("bfs", "dfs", "ucs", "greedy", "astar"):
+        for alg in ("bfs", "dfs", "astar"):
             res = run_search_analysis(full_graph, df, "SYN0001", "SYN0020", alg)
             self.assertTrue(res["path_found"])
             self.assertEqual(res["path"][0], "SYN0001")
             self.assertEqual(res["path"][-1], "SYN0020")
             self.assertGreater(res["visited_count"], 0)
+
+        for removed_alg in ("ucs", "greedy"):
+            with self.assertRaises(ValueError):
+                run_search_analysis(full_graph, df, "SYN0001", "SYN0020", removed_alg)
 
 
 if __name__ == "__main__":

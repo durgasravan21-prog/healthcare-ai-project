@@ -1,0 +1,8 @@
+.venv/
+.git/
+.vercel/
+__pycache__/
+*.pyc
+tests/
+healthcare_ai_complete.zip
+main.py

@@ -30,7 +30,7 @@ class FlaskApiTests(unittest.TestCase):
         self.assertTrue(len(analysis.get_json()["category_patterns"]) == 10)
 
     def test_search_endpoint_and_validation(self):
-        for alg in ("bfs", "dfs", "ucs", "greedy", "astar"):
+        for alg in ("bfs", "dfs", "astar"):
             res = self.client.post("/api/search", json={
                 "start": "SYN0001",
                 "goal": "SYN0020",
@@ -49,12 +49,13 @@ class FlaskApiTests(unittest.TestCase):
         })
         self.assertEqual(bad_id.status_code, 404)
 
-        bad_alg = self.client.post("/api/search", json={
-            "start": "SYN0001",
-            "goal": "SYN0020",
-            "algorithm": "invalid_alg",
-        })
-        self.assertEqual(bad_alg.status_code, 400)
+        for removed_alg in ("ucs", "greedy", "invalid_alg"):
+            bad_alg = self.client.post("/api/search", json={
+                "start": "SYN0001",
+                "goal": "SYN0020",
+                "algorithm": removed_alg,
+            })
+            self.assertEqual(bad_alg.status_code, 400)
 
     def test_knowledge_endpoint(self):
         res = self.client.post("/api/knowledge", json={"patient_id": "SYN0001"})

@@ -3,7 +3,7 @@
 const META = {
   overview: ["Overview", "Summary metrics and records from data/healthcare_records.csv."],
   analysis: ["Dataset Analysis", "Category, severity, visit-type, and age-group distributions."],
-  search: ["Patient Search Algorithms", "BFS, DFS, UCS, Greedy, and A* on the 500-node patient similarity graph."],
+  search: ["Patient Search Algorithms", "BFS, DFS, and A* on the 500-node patient similarity graph."],
   knowledge: ["Knowledge-Based Reasoning", "Dataset-derived IF-THEN educational data-review rules."],
   ml: ["Machine Learning (Decision Tree)", "Train/test evaluation, confusion matrix, and patient prediction."],
   clustering: ["Patient Clustering (K-Means)", "Standardized K-Means clustering on age, symptom days, and severity."],

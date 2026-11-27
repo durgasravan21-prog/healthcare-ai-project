@@ -144,15 +144,6 @@ def _path_cost(graph, path):
     return round(sum(next(c for n, c in graph[path[i]] if n == path[i + 1]) for i in range(len(path) - 1)), 3)
 
 
-def heuristic(graph, node, goal):
-    if node == goal:
-        return 0.0
-    sim = graph.similarities.get((node, goal))
-    if sim is None and node in graph.records and goal in graph.records:
-        sim = _record_similarity(graph.records[node], graph.records[goal])
-    return 1.0 - (sim or 0.0)
-
-
 def _bfs_trace(graph, start, goal):
     _validate(graph, start, goal)
     q, parent, visited = deque([start]), {start: None}, []
@@ -183,9 +174,9 @@ def _dfs_trace(graph, start, goal):
     return None, visited
 
 
-def _ucs_trace(graph, start, goal, use_astar=False):
+def _astar_trace(graph, start, goal):
     _validate(graph, start, goal)
-    pq = [(1.0 if (use_astar and start != goal) else 0.0, 0.0, start)]
+    pq = [(1.0 if start != goal else 0.0, 0.0, start)]
     best, parent, visited = {start: 0.0}, {start: None}, []
     while pq:
         _, cost, node = heapq.heappop(pq)
@@ -198,41 +189,19 @@ def _ucs_trace(graph, start, goal, use_astar=False):
             nc = cost + edge_cost
             if nc < best.get(nb, float("inf")):
                 best[nb], parent[nb] = nc, node
-                h = (0.0 if nb == goal else 1.0) if use_astar else 0.0
+                h = 0.0 if nb == goal else 1.0
                 heapq.heappush(pq, (nc + h, nc, nb))
     return None, float("inf"), visited
 
 
-def _greedy_trace(graph, start, goal):
-    _validate(graph, start, goal)
-    pq, seen, parent, visited = [(heuristic(graph, start, goal), start)], set(), {start: None}, []
-    while pq:
-        _, node = heapq.heappop(pq)
-        if node in seen:
-            continue
-        seen.add(node)
-        visited.append(node)
-        if node == goal:
-            return _reconstruct(parent, goal), visited
-        for nb, _ in graph[node]:
-            if nb not in seen and nb not in parent:
-                parent[nb] = node
-                heapq.heappush(pq, (heuristic(graph, nb, goal), nb))
-    return None, visited
-
-
 def bfs(graph, start, goal): return _bfs_trace(graph, start, goal)[0]
 def dfs(graph, start, goal): return _dfs_trace(graph, start, goal)[0]
-def uniform_cost(graph, start, goal): return _ucs_trace(graph, start, goal, False)[:2]
-def greedy_best_first(graph, start, goal): return _greedy_trace(graph, start, goal)[0]
-def a_star(graph, start, goal): return _ucs_trace(graph, start, goal, True)[:2]
+def a_star(graph, start, goal): return _astar_trace(graph, start, goal)[:2]
 
 
 ALGORITHMS = {
     "bfs": "Breadth-First Search (BFS)",
     "dfs": "Depth-First Search (DFS)",
-    "ucs": "Uniform Cost Search (UCS)",
-    "greedy": "Greedy Best-First Search",
     "astar": "A* Search",
 }
 
@@ -251,13 +220,8 @@ def run_search_analysis(graph, data, start, goal, algorithm_key):
     elif key == "dfs":
         path, visited = _dfs_trace(graph, s, g)
         cost = _path_cost(graph, path)
-    elif key == "ucs":
-        path, cost, visited = _ucs_trace(graph, s, g, False)
-    elif key == "greedy":
-        path, visited = _greedy_trace(graph, s, g)
-        cost = _path_cost(graph, path)
     else:
-        path, cost, visited = _ucs_trace(graph, s, g, True)
+        path, cost, visited = _astar_trace(graph, s, g)
     elapsed_ms = round((time.perf_counter() - t0) * 1000, 3)
 
     lookup = data.assign(patient_id=data["patient_id"].astype(str).str.upper()).set_index("patient_id").to_dict("index")
@@ -297,12 +261,13 @@ def describe_path(path, data, graph):
 def create_graph_visualization(graph, start, goal, path, output_dir=None):
     """Save a local graph view around the selected path."""
     from pathlib import Path
+    from healthcare_ai.visualizations import OUTPUT_DIR
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
     import numpy as np
 
-    out = Path(output_dir) if output_dir else Path(__file__).resolve().parent.parent / "output"
+    out = Path(output_dir) if output_dir else OUTPUT_DIR
     out.mkdir(parents=True, exist_ok=True)
     path = path or []
     visible = set(path) | {nb for n in path for nb, _ in graph[n]} | {start, goal}

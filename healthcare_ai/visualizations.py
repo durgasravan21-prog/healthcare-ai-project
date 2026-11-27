@@ -1,11 +1,21 @@
 """Generate Matplotlib PNG charts from dataset and model outputs."""
+import os
+import tempfile
 from pathlib import Path
+
+if os.environ.get("VERCEL"):
+    os.environ.setdefault("MPLCONFIGDIR", str(Path(tempfile.gettempdir()) / "matplotlib"))
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from sklearn.metrics import confusion_matrix
 
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "output"
+OUTPUT_DIR = (
+    Path(tempfile.gettempdir()) / "healthcare_ai_output"
+    if os.environ.get("VERCEL")
+    else Path(__file__).resolve().parent.parent / "output"
+)
 
 
 def _save(fig, filename):

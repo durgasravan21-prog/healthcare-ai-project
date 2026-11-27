@@ -8,8 +8,6 @@ from healthcare_ai.search import (
     graph_stats,
     bfs,
     dfs,
-    uniform_cost,
-    greedy_best_first,
     a_star,
     describe_path,
     create_graph_visualization,
@@ -83,9 +81,7 @@ def search_menu(data):
 
     print("\n1. BFS - fewest edges")
     print("2. DFS - depth-first exploration")
-    print("3. UCS - lowest total edge cost")
-    print("4. Greedy Best-First - follows goal similarity")
-    print("5. A* - path cost + admissible heuristic")
+    print("3. A* - path cost + admissible heuristic")
     choice = input("Choose algorithm: ").strip()
 
     if choice == "1":
@@ -95,18 +91,11 @@ def search_menu(data):
         path = dfs(graph, start, goal)
         algorithm = "DFS"
     elif choice == "3":
-        path, cost = uniform_cost(graph, start, goal)
-        algorithm = "Uniform Cost Search"
-        print(f"Optimal total edge cost: {cost:.3f}")
-    elif choice == "4":
-        path = greedy_best_first(graph, start, goal)
-        algorithm = "Greedy Best-First Search"
-    elif choice == "5":
         path, cost = a_star(graph, start, goal)
         algorithm = "A* Search"
         print(f"Optimal total edge cost: {cost:.3f}")
     else:
-        print("Invalid choice. Enter a number from 1 to 5.")
+        print("Invalid choice. Enter a number from 1 to 3.")
         return
 
     print(f"\nAlgorithm selected: {algorithm}")
@@ -135,7 +124,7 @@ def main():
         print("""
 1. Dataset overview
 2. Healthcare pattern analysis
-3. Search algorithms (BFS, DFS, UCS, Greedy, A*)
+3. Search algorithms (BFS, DFS, A*)
 4. Run data-derived rules on a selected patient record
 5. Train and evaluate Decision Tree; predict selected record
 6. Cluster all patient records with K-Means

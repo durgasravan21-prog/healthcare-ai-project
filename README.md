@@ -17,7 +17,7 @@ healthcare-ai-project/
 ├── healthcare_ai/
 │   ├── __init__.py
 │   ├── analysis.py          # Overview & category/severity pattern analysis
-│   ├── search.py            # 500-node similarity graph + BFS, DFS, UCS, Greedy, A*
+│   ├── search.py            # 500-node similarity graph + BFS, DFS, A*
 │   ├── knowledge.py         # Dataset-quartile IF-THEN rule engine
 │   ├── machine_learning.py  # Decision Tree classifier & K-Means clustering
 │   ├── language.py          # Symptom tokenization, Naive Bayes & TF-IDF retrieval
@@ -68,7 +68,7 @@ healthcare-ai-project/
 | `/api/patients` | `GET` | Lists/filters CSV patient records |
 | `/api/overview` | `GET` | Dataset summary metrics and distributions |
 | `/api/analysis` | `GET` | Severity and category-based pattern tables |
-| `/api/search` | `POST` | Runs `bfs`, `dfs`, `ucs`, `greedy`, or `astar` between two patient IDs |
+| `/api/search` | `POST` | Runs `bfs`, `dfs`, or `astar` between two patient IDs |
 | `/api/knowledge` | `POST` | Evaluates dataset-quartile IF-THEN rules on a patient record |
 | `/api/ml/decision-tree` | `GET` | Held-out test metrics, feature importance, confusion matrix |
 | `/api/ml/predict` | `POST` | Decision Tree prediction & probabilities for one patient ID |

@@ -184,13 +184,17 @@ def create_app(data_path=None):
     def serve_output_image(filename):
         if not SAFE_PNG.match(filename):
             return jsonify({"error": "Invalid filename."}), 400
-        target = (OUTPUT_DIR / filename).resolve()
-        if target.parent != OUTPUT_DIR.resolve() or not target.exists():
-            return jsonify({"error": "Image not found."}), 404
-        return send_from_directory(str(OUTPUT_DIR), filename)
+        for folder in (OUTPUT_DIR, BASE_DIR / "output"):
+            target = (folder / filename).resolve()
+            if target.parent == folder.resolve() and target.exists():
+                return send_from_directory(str(folder), filename)
+        return jsonify({"error": "Image not found."}), 404
 
     return app
 
 
+app = create_app()
+
+
 if __name__ == "__main__":
-    create_app().run(host="127.0.0.1", port=5000, debug=False)
+    app.run(host="127.0.0.1", port=5000, debug=False)
